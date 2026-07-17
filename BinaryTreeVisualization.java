@@ -14,7 +14,7 @@ public class BinaryTreeVisualization {
 
     private static void printTree(Node node, String prefix, boolean isTail) {
         if (node == null) return;
-
+        
         System.out.println(prefix + (isTail ? "└── " : "├── ") + node.val);
 
         List<Node> children = new ArrayList<>();
